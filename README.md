@@ -15,7 +15,7 @@ GitHubが自動生成する「Source code (zip)」「Source code (tar.gz)」に�
 配布ZIPには次のものが入っています。
 
 - Android上で、端末にインストール済みの公式1.0.7を取り出し、代替サーバーへ接続するAPKを作るパッチャー
-- 停止済みBlueStacksから公式版のセーブを読み取り専用で取り出すWindows x64ツール
+- 停止済みBlueStacksの`Data.vhd`または`Data.vhdx`から、公式版のセーブを読み取り専用で取り出すWindows x64ツール
 - 導入、セーブ移行、更新、失敗時の対処を説明するHTML
 
 公式APK、OBB、セーブデータ、署名用の秘密鍵は配布ZIPに含まれません。
